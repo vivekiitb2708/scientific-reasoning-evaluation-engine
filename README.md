@@ -1,3 +1,5 @@
+![ChemReason — Scientific AI Evaluation](docs/cover.svg)
+
 # ✳ ChemReason — Scientific AI Evaluation Workbench
 
 **Audit the answer. Examine the reasoning.**

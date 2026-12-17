@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="ChemReason scientific AI evaluation cover">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081927"/><stop offset="1" stop-color="#12384a"/></linearGradient><radialGradient id="n"><stop stop-color="#caffef"/><stop offset="1" stop-color="#40caaa"/></radialGradient><pattern id="g" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#355568" stroke-width=".6" opacity=".5"/></pattern></defs>
+<rect width="1200" height="380" rx="20" fill="url(#bg)"/><rect width="1200" height="380" fill="url(#g)"/>
+<circle cx="930" cy="185" r="165" fill="none" stroke="#66dec4" stroke-opacity=".12"/><circle cx="930" cy="185" r="120" fill="none" stroke="#66dec4" stroke-opacity=".08"/>
+<g fill="none" stroke-width="2"><ellipse cx="930" cy="185" rx="180" ry="58" transform="rotate(25 930 185)" stroke="#73e0c8"/><ellipse cx="930" cy="185" rx="180" ry="58" transform="rotate(-28 930 185)" stroke="#619dbc"/><ellipse cx="930" cy="185" rx="180" ry="58" transform="rotate(91 930 185)" stroke="#73e0c8"/></g><circle cx="930" cy="185" r="25" fill="url(#n)"/><circle cx="1090" cy="235" r="7" fill="#87efd5"/><circle cx="840" cy="55" r="5" fill="#91b9ec"/>
+<text x="75" y="82" fill="#72dfc8" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">SCIENTIFIC AI EVALUATION WORKBENCH</text>
+<text x="75" y="170" fill="#ffffff" font-family="Arial,sans-serif" font-size="76" font-weight="bold">Chem<tspan fill="#76e9d0">Reason</tspan></text>
+<text x="75" y="225" fill="#c0d6df" font-family="Arial,sans-serif" font-size="26">Audit the answer. Examine the reasoning.</text>
+<rect x="75" y="275" width="142" height="47" rx="9" fill="#153e46" stroke="#4ea996"/><text x="95" y="306" fill="#86ecd3" font-family="Arial,sans-serif" font-size="17" font-weight="bold">50 Draft Cases</text>
+<rect x="230" y="275" width="160" height="47" rx="9" fill="#153e46" stroke="#4ea996"/><text x="249" y="306" fill="#86ecd3" font-family="Arial,sans-serif" font-size="17" font-weight="bold">5 Chemistry Areas</text>
+<rect x="403" y="275" width="163" height="47" rx="9" fill="#153e46" stroke="#4ea996"/><text x="422" y="306" fill="#86ecd3" font-family="Arial,sans-serif" font-size="17" font-weight="bold">Open Evaluation</text>
+</svg>

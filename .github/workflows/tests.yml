@@ -1,11 +1,35 @@
-name: Python tests
-on: [push, pull_request]
+name: Scientific evaluation checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
 jobs:
-  test:
-    runs-on: ubuntu-latest
+  python-tests:
+    name: Python 3.11 · ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python -m unittest discover -s tests -v
+          python-version: '3.11'
+      - name: Run scientific evaluation unit tests
+        run: python -m unittest discover -s tests -v
+  browser-logic:
+    name: Browser logic · Node 22
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate JavaScript syntax
+        run: node --check docs/app.js
+      - name: Validate browser scoring and dataset
+        run: node docs/test.js
